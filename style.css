@@ -1,0 +1,52 @@
+body {
+    background-image: url(img/bg.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+    margin: 0px;
+
+    display: flex;
+    justify-content: center;
+}
+
+#mainstuff {
+    width: 50%;
+
+    background-color: white;
+}
+
+header {
+    & h1 {
+        text-align: center;
+        background-color: aqua;
+    }
+}
+
+#scimates {
+    background-color: lightblue;
+    & iframe {
+        width: 75%;
+        height: 50vh;
+    }
+}
+
+#markers {
+    background-color: aquamarine;
+}
+
+#primer {
+    width: 70.71vh; /*100/sqrt(2) cuz a4 proportions*/
+    height: 100vh;
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    
+    background-color: white;
+}
+
+.pdf { 
+    width: 100%;
+    margin: 5px;
+}
